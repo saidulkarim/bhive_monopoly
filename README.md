@@ -16,13 +16,14 @@ bHiVE Monopoly brings property-trading strategy to an English and Bangla gaming 
 
 ## Download and Install
 
-Android beta builds will be available in this repository's **Releases** section.
+**[⬇ Download Android APK — v1.0.0-beta.1](https://github.com/saidulkarim/bhive_monopoly/releases/download/v1.0.0-beta.1/bhive-monopoly-v1.0.0-beta.1-android.apk)**
 
-1. Open **Releases** and select the beta release you want to test.
-2. Expand **Assets** and download the attached `.apk` file.
-3. Open the downloaded APK on your Android device.
-4. If prompted, allow installation from the browser or file manager used to open the APK.
-5. Complete installation and launch **bHiVE Monopoly**.
+[Beta release notes](https://github.com/saidulkarim/bhive_monopoly/releases/tag/v1.0.0-beta.1) · [All releases](https://github.com/saidulkarim/bhive_monopoly/releases)
+
+1. Click **Download Android APK** above to download the beta build directly.
+2. Open the downloaded APK on your Android device.
+3. If prompted, allow installation from the browser or file manager used to open the APK.
+4. Complete installation and launch **bHiVE Monopoly**.
 
 The automatically generated **Source code (zip)** and **Source code (tar.gz)** downloads contain project source files. Download the **APK** to install the Android game.
 
